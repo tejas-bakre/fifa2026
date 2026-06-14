@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+models/*.pkl
+.DS_Store
+.idea/
+.vscode/
